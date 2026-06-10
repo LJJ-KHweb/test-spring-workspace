@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: semi
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:XE
+    username: C##JJ
+    password: JJ
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+  web:
+    resources:
+      static-locations: file:uploads/
+  mvc:
+    static-path-pattern: /uploads/**
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+       
+server:
+  port: 80
